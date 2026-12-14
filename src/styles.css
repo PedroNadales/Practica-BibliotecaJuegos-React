@@ -1,0 +1,162 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f0f2f5;
+  color-scheme: light;
+}
+:root[data-theme='oscuro'] {
+  color: #eee;
+  background: #20242a;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.aplicacion {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+header,
+footer {
+  text-align: center;
+  padding: 12px;
+}
+h1 {
+  font-size: 28px;
+}
+h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+.panel {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 20px 0;
+}
+:root[data-theme='oscuro'] .panel,
+:root[data-theme='oscuro'] .tarjeta {
+  background: #2c323b;
+  border-color: #68717e;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  margin: 4px;
+  border: 1px solid #777;
+  border-radius: 4px;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2873cc;
+  outline-offset: 2px;
+}
+label {
+  display: block;
+  margin: 12px 0;
+}
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #888;
+  border-radius: 4px;
+}
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.casilla input {
+  width: auto;
+  margin: 0;
+}
+.acciones,
+.buscador {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.buscador label {
+  flex: 1;
+  min-width: 140px;
+}
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 15px;
+}
+.tarjeta {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 4px;
+}
+.tarjeta.seleccionada {
+  outline: 3px solid #2873cc;
+}
+.tarjeta img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+.estrellas button {
+  font-size: 22px;
+  padding: 2px 6px;
+  background: transparent;
+  color: #777;
+}
+.estrellas.grandes button {
+  font-size: 28px;
+}
+.estrellas .marcada {
+  color: #886000;
+}
+:root[data-theme='oscuro'] .estrellas .marcada {
+  color: #ffd166;
+}
+.error {
+  color: #b11919;
+}
+.peligro {
+  color: #a11414;
+}
+:root[data-theme='oscuro'] .error,
+:root[data-theme='oscuro'] .peligro {
+  color: #ffaaaa;
+}
+@media (max-width: 500px) {
+  .aplicacion {
+    padding: 10px;
+  }
+  .panel {
+    padding: 12px;
+  }
+  .lista {
+    grid-template-columns: 1fr;
+  }
+}
